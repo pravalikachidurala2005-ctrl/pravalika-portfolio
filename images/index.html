@@ -1,83 +1,142 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JobTrack | Application Manager</title>
+    <title>Pravalika | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="header">
-        <h1>JobTrack</h1>
-        <p>Manage your job applications in one place</p>
+    <header>
+        <nav>
+            <h2>Pravalika.</h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <main class="container">
+    <section id="home" class="hero">
+        <p class="intro">Hello, I'm</p>
+        <h1>Chidurala Pravalika</h1>
+        <h2>B.Tech ECE Student | Aspiring Software Developer</h2>
+        <p>
+            Interested in Python development, AI applications
+            and building practical technology solutions.
+        </p>
+        <a href="#projects" class="btn">View My Projects</a>
+    </section>
 
-        <section class="stats">
-            <div class="stat-card">
-                <h3>Total Applications</h3>
-                <p id="totalApplications">0</p>
-            </div>
-            <div class="stat-card">
-                <h3>Applied</h3>
-                <p id="appliedCount">0</p>
-            </div>
-            <div class="stat-card">
-                <h3>Interviews</h3>
-                <p id="interviewCount">0</p>
-            </div>
-            <div class="stat-card">
-                <h3>Selected</h3>
-                <p id="selectedCount">0</p>
-            </div>
-        </section>
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a B.Tech Electronics and Communication Engineering
+            student with an interest in software development and
+            emerging technologies. I enjoy learning new skills and
+            developing projects that solve real-world problems.
+        </p>
+    </section>
 
-        <section class="form-section">
-            <h2>Add Job Application</h2>
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills-list">
+            <span>Python</span>
+            <span>Embedded C</span>
+            <span>Basic C</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>FastAPI</span>
+            <span>SQLite</span>
+            <span>Git & GitHub</span>
+        </div>
+    </section>
 
-            <form id="jobForm">
-                <input type="text" id="company" placeholder="Company Name" required>
-                <input type="text" id="role" placeholder="Job Role" required>
-                <input type="date" id="applicationDate" required>
-
-                <select id="status" required>
-                    <option value="Applied">Applied</option>
-                    <option value="Assessment">Assessment</option>
-                    <option value="Interview">Interview</option>
-                    <option value="Selected">Selected</option>
-                    <option value="Rejected">Rejected</option>
-                </select>
-
-                <textarea id="notes" placeholder="Notes (optional)"></textarea>
-
-                <button type="submit">Add Application</button>
-            </form>
-        </section>
-
-        <section class="applications-section">
-            <h2>My Applications</h2>
-
-            <div id="applicationsList">Loading applications...</div>
-        </section><div class="search-controls">
-    <input
-        type="text"
-        id="searchInput"
-        placeholder="Search by company or job role..."
-    >
-
-    <select id="filterStatus">
-        <option value="All">All Statuses</option>
-        <option value="Applied">Applied</option>
-        <option value="Assessment">Assessment</option>
-        <option value="Interview">Interview</option>
-        <option value="Selected">Selected</option>
-        <option value="Rejected">Rejected</option>
-    </select>
+    <section id="projects">
+        <h2>My Projects</h2>
+<div class="project-images">
+    <img src="images/A.png" alt="SupportAI Dashboard">
+    <img src="images/AA.png" alt="SupportAI Complaint Analysis">
+    <img src="images/AAA.png" alt="SupportAI Complaint History and Settings">
 </div>
 
-    </main>
+
+        
+<div class="project-card">
+    <h3>SupportAI – AI-Powered Customer Support Automation System</h3>
+
+    <p>
+        Developed an AI-powered customer support application that
+        automatically analyzes customer complaints, detects sentiment,
+        classifies complaint categories, identifies priority levels,
+        and generates professional customer responses.
+    </p>
+
+    <p><strong>Key Features:</strong></p>
+    <ul>
+        <li>AI-based complaint analysis</li>
+        <li>Sentiment and priority detection</li>
+        <li>Automatic response generation</li>
+        <li>Complaint history using SQLite</li>
+        <li>Interactive web dashboard</li>
+    </ul>
+
+    <p>
+        <strong>Technologies:</strong>
+        Python, FastAPI, Gemini AI, SQLite, HTML, CSS, JavaScript
+    </p>
+
+    <a href="https://github.com/pravalikachidurala2005-ctrl/Support-AI-Customer-Support-System"
+       target="_blank" rel="noopener noreferrer">
+        View Project on GitHub
+    </a>
+</div>
+<div class="project-card">
+    <h3>JobTrack – Job Application Tracker</h3>
+
+    <p>
+        Developed a web-based application to help job seekers
+        manage and track their job applications efficiently.
+    </p>
+
+    <p><strong>Key Features:</strong></p>
+    <ul>
+        <li>Add, edit and delete job applications</li>
+        <li>Track application status</li>
+        <li>Search applications by company or role</li>
+        <li>Filter applications by status</li>
+        <li>View application statistics</li>
+    </ul>
+
+    <p>
+        <strong>Technologies:</strong>
+        Python, FastAPI, SQLite, HTML, CSS, JavaScript
+    </p>
+
+    <a href="https://github.com/pravalikachidurala2005-ctrl/JobTrack"
+       target="_blank" rel="noopener noreferrer">
+        View Project on GitHub
+    </a>
+</div>
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: pravalikachidurala2005@gmail.com</p>
+        <p>GitHub: https://github.com/pravalikachidurala2005-ctrl</p>
+        <p>LinkedIn: https://www.linkedin.com/in/chidurala-pravalika-346483312/K</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Chidurala Pravalika. All Rights Reserved.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
